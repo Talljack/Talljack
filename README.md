@@ -1,6 +1,10 @@
 <h1 align="center">Talljack</h1>
 
 <p align="center">
+  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
   <strong>Independent builder shipping local-first Apple apps, AI developer tools, and indie platforms.</strong>
 </p>
 
