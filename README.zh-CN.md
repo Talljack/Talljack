@@ -69,6 +69,7 @@
 
 | 项目 | 解决什么问题 | 热度 |
 | --- | --- | --- |
+| [shipzero](https://github.com/Talljack/shipzero) | 基于 Next.js 16、AI SDK 7、Supabase RLS、Stripe + Creem 与 Agent Skills 的开源 AI SaaS 建站模板 | [![Stars](https://img.shields.io/github/stars/Talljack/shipzero?style=flat-square&label=stars)](https://github.com/Talljack/shipzero/stargazers) |
 | [skills](https://github.com/Talljack/skills) | 适用于 Codex、Claude Code、OpenCode、Gemini CLI 与 Hermes Agent 的可复用 Agent Skills | [![Stars](https://img.shields.io/github/stars/Talljack/skills?style=flat-square&label=stars)](https://github.com/Talljack/skills/stargazers) |
 | [ios-qa-agent](https://github.com/Talljack/ios-qa-agent) | 本地优先的 iOS Simulator AI QA 自动化验收 Agent | [![Stars](https://img.shields.io/github/stars/Talljack/ios-qa-agent?style=flat-square&label=stars)](https://github.com/Talljack/ios-qa-agent/stargazers) |
 | [menu-hub](https://github.com/Talljack/menu-hub) | 无需录屏权限的原生 Swift 6 macOS 菜单栏管理器 | [![Stars](https://img.shields.io/github/stars/Talljack/menu-hub?style=flat-square&label=stars)](https://github.com/Talljack/menu-hub/stargazers) |
