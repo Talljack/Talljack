@@ -69,6 +69,7 @@ A Bento-style builder profile platform combining Stripe-verified revenue badges,
 
 | Project | What it helps you do | Signal |
 | --- | --- | --- |
+| [shipzero](https://github.com/Talljack/shipzero) | Open-source AI SaaS starter with Next.js 16, AI SDK 7, Supabase RLS, Stripe + Creem & Agent Skills | [![Stars](https://img.shields.io/github/stars/Talljack/shipzero?style=flat-square&label=stars)](https://github.com/Talljack/shipzero/stargazers) |
 | [skills](https://github.com/Talljack/skills) | Reusable Agent Skills for Codex, Claude Code, OpenCode, Gemini CLI, and Hermes Agent | [![Stars](https://img.shields.io/github/stars/Talljack/skills?style=flat-square&label=stars)](https://github.com/Talljack/skills/stargazers) |
 | [ios-qa-agent](https://github.com/Talljack/ios-qa-agent) | Local-first AI QA Agent for iOS Simulator with adaptive UI verification and evidence verdicts | [![Stars](https://img.shields.io/github/stars/Talljack/ios-qa-agent?style=flat-square&label=stars)](https://github.com/Talljack/ios-qa-agent/stargazers) |
 | [menu-hub](https://github.com/Talljack/menu-hub) | Native Swift 6 macOS menu bar manager with zero Screen Recording permission | [![Stars](https://img.shields.io/github/stars/Talljack/menu-hub?style=flat-square&label=stars)](https://github.com/Talljack/menu-hub/stargazers) |
