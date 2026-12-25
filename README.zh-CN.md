@@ -28,9 +28,9 @@
 
 ### [KeyBox 密钥盒](https://www.talljack.me/keybox) — 零云端明文的本地保险库与 AI Agent 密钥代理
 
-面向 macOS & iOS 与 AI 时代打造的纯本地 AES-256-GCM 加密保险库。一库统管网站密码、Passkeys、RFC 6238 两步验证码（2FA）、Apple Wallet 质感银行卡与 60+ 开发者 API Key——支持 `⌥K → ↩` 一键自动填入 T3 Code / Cursor / 浏览器，并通过 `kb mcp` / `kb run` 让 AI Agent 在零明文下安全调用密钥。
+面向 macOS & iOS 与 AI 时代打造的纯本地 AES-256-GCM 加密保险库。一库统管网站密码、Passkeys、RFC 6238 两步验证码（2FA）、Apple Wallet 质感银行卡与 60+ 开发者 API Key——支持 `brew install --cask talljack/tap/keybox` 一行安装、`⌥K → ↩` 自动填入 T3 Code / Cursor / 浏览器，以及 `kb setup` 一键接入 AI Agent 零明文 MCP。
 
-[**下载 macOS 安装包 (Apple 公证 DMG) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.4.0-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**了解更多 →**](https://www.talljack.me/keybox)
+[**下载 macOS 安装包 (Apple 公证 DMG) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.5.2-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**GitHub / MCP 技能 →**](https://github.com/Talljack/keybox-mcp) &nbsp;·&nbsp; [**了解更多 →**](https://www.talljack.me/keybox)
 
 `Swift 6` `SwiftUI` `CryptoKit` `macOS 14+` `iOS 17+` `MCP / CLI` `零云端明文`
 
@@ -69,6 +69,8 @@
 
 | 项目 | 解决什么问题 | 热度 |
 | --- | --- | --- |
+| [keybox-mcp](https://github.com/Talljack/keybox-mcp) | KeyBox 零明文 AI Agent MCP 分发仓库、通用 `keybox-secrets` 技能（支持 `npx skills add`）与 `.kbvault` 独立解密脚本 | [![Stars](https://img.shields.io/github/stars/Talljack/keybox-mcp?style=flat-square&label=stars)](https://github.com/Talljack/keybox-mcp/stargazers) |
+| [homebrew-tap](https://github.com/Talljack/homebrew-tap) | Talljack 官方 Homebrew 软件源（`brew install --cask talljack/tap/keybox` 一行安装公证应用与 `kb` CLI） | [![Stars](https://img.shields.io/github/stars/Talljack/homebrew-tap?style=flat-square&label=stars)](https://github.com/Talljack/homebrew-tap/stargazers) |
 | [shipzero](https://github.com/Talljack/shipzero) | 基于 Next.js 16、AI SDK 7、Supabase RLS、Stripe + Creem 与 Agent Skills 的开源 AI SaaS 建站模板 | [![Stars](https://img.shields.io/github/stars/Talljack/shipzero?style=flat-square&label=stars)](https://github.com/Talljack/shipzero/stargazers) |
 | [skills](https://github.com/Talljack/skills) | 适用于 Codex、Claude Code、OpenCode、Gemini CLI 与 Hermes Agent 的可复用 Agent Skills | [![Stars](https://img.shields.io/github/stars/Talljack/skills?style=flat-square&label=stars)](https://github.com/Talljack/skills/stargazers) |
 | [skill-market](https://github.com/Talljack/skill-market) | 可自托管的个人 AI Agent Skills 技能市场，内置 22 个实战技能与一键安装命令（[在线体验](https://skills.indiehackers.cv)） | [![Stars](https://img.shields.io/github/stars/Talljack/skill-market?style=flat-square&label=stars)](https://github.com/Talljack/skill-market/stargazers) |
