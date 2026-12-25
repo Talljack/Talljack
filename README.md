@@ -28,9 +28,9 @@
 
 ### [KeyBox](https://www.talljack.me/keybox) — zero-plaintext local vault & AI Agent secret broker
 
-A local-first AES-256-GCM vault for macOS & iOS built for the AI era. Unifies passwords, Passkeys, RFC 6238 2FA, Apple Wallet-style bank cards, and 60+ developer API keys — with universal `⌥K → ↩` auto-fill into T3 Code / Cursor / browsers and zero-plaintext `kb mcp` / `kb run` injection for AI coding agents.
+A local-first AES-256-GCM vault for macOS & iOS built for the AI era. Unifies passwords, Passkeys, RFC 6238 2FA, Apple Wallet-style bank cards, and 60+ developer API keys — with `brew install --cask talljack/tap/keybox`, universal `⌥K → ↩` auto-fill into T3 Code / Cursor / browsers, and 1-command `kb setup` zero-plaintext MCP wiring for AI coding agents.
 
-[**Download macOS DMG (Apple Notarized) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.4.0-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**Learn more →**](https://www.talljack.me/keybox)
+[**Download macOS DMG (Apple Notarized) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.5.2-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**GitHub / MCP Skill →**](https://github.com/Talljack/keybox-mcp) &nbsp;·&nbsp; [**Learn more →**](https://www.talljack.me/keybox)
 
 `Swift 6` `SwiftUI` `CryptoKit` `macOS 14+` `iOS 17+` `MCP / CLI` `Zero Cloud Plaintext`
 
@@ -69,6 +69,8 @@ A Bento-style builder profile platform combining Stripe-verified revenue badges,
 
 | Project | What it helps you do | Signal |
 | --- | --- | --- |
+| [keybox-mcp](https://github.com/Talljack/keybox-mcp) | Zero-plaintext AI Agent MCP distribution, universal `keybox-secrets` Skill (`npx skills add`), and standalone `.kbvault` decryptor | [![Stars](https://img.shields.io/github/stars/Talljack/keybox-mcp?style=flat-square&label=stars)](https://github.com/Talljack/keybox-mcp/stargazers) |
+| [homebrew-tap](https://github.com/Talljack/homebrew-tap) | Official Homebrew Cask tap (`brew install --cask talljack/tap/keybox`) for Apple-notarized macOS apps & `kb` CLI | [![Stars](https://img.shields.io/github/stars/Talljack/homebrew-tap?style=flat-square&label=stars)](https://github.com/Talljack/homebrew-tap/stargazers) |
 | [shipzero](https://github.com/Talljack/shipzero) | Open-source AI SaaS starter with Next.js 16, AI SDK 7, Supabase RLS, Stripe + Creem & Agent Skills | [![Stars](https://img.shields.io/github/stars/Talljack/shipzero?style=flat-square&label=stars)](https://github.com/Talljack/shipzero/stargazers) |
 | [skills](https://github.com/Talljack/skills) | Reusable Agent Skills for Codex, Claude Code, OpenCode, Gemini CLI, and Hermes Agent | [![Stars](https://img.shields.io/github/stars/Talljack/skills?style=flat-square&label=stars)](https://github.com/Talljack/skills/stargazers) |
 | [skill-market](https://github.com/Talljack/skill-market) | Self-hosted AI Agent Skills marketplace with 22 `SKILL.md` playbooks, one-click install & live preview ([Demo](https://skills.indiehackers.cv)) | [![Stars](https://img.shields.io/github/stars/Talljack/skill-market?style=flat-square&label=stars)](https://github.com/Talljack/skill-market/stargazers) |
