@@ -30,7 +30,7 @@
 
 A local-first AES-256-GCM vault for macOS & iOS built for the AI era. Unifies passwords, Passkeys, RFC 6238 2FA, Apple Wallet-style bank cards, and 60+ developer API keys — with `brew install --cask talljack/tap/keybox`, universal `⌥K → ↩` auto-fill into T3 Code / Cursor / browsers, and 1-command `kb setup` zero-plaintext MCP wiring for AI coding agents.
 
-[**Download macOS DMG (Apple Notarized) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.5.2-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**GitHub / MCP Skill →**](https://github.com/Talljack/keybox-mcp) &nbsp;·&nbsp; [**Learn more →**](https://www.talljack.me/keybox)
+[**Download macOS DMG (Apple Notarized) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.6.0-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**GitHub / MCP Skill →**](https://github.com/Talljack/keybox-mcp) &nbsp;·&nbsp; [**Learn more →**](https://www.talljack.me/keybox)
 
 `Swift 6` `SwiftUI` `CryptoKit` `macOS 14+` `iOS 17+` `MCP / CLI` `Zero Cloud Plaintext`
 
