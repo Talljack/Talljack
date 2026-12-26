@@ -30,7 +30,7 @@
 
 面向 macOS & iOS 与 AI 时代打造的纯本地 AES-256-GCM 加密保险库。一库统管网站密码、Passkeys、RFC 6238 两步验证码（2FA）、Apple Wallet 质感银行卡与 60+ 开发者 API Key——支持 `brew install --cask talljack/tap/keybox` 一行安装、`⌥K → ↩` 自动填入 T3 Code / Cursor / 浏览器，以及 `kb setup` 一键接入 AI Agent 零明文 MCP。
 
-[**下载 macOS 安装包 (Apple 公证 DMG) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.5.2-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**GitHub / MCP 技能 →**](https://github.com/Talljack/keybox-mcp) &nbsp;·&nbsp; [**了解更多 →**](https://www.talljack.me/keybox)
+[**下载 macOS 安装包 (Apple 公证 DMG) ↓**](https://www.talljack.me/downloads/keybox/KeyBox-0.6.0-macOS.dmg) &nbsp;·&nbsp; [**iOS App Store →**](https://apps.apple.com/app/id6846464778) &nbsp;·&nbsp; [**GitHub / MCP 技能 →**](https://github.com/Talljack/keybox-mcp) &nbsp;·&nbsp; [**了解更多 →**](https://www.talljack.me/keybox)
 
 `Swift 6` `SwiftUI` `CryptoKit` `macOS 14+` `iOS 17+` `MCP / CLI` `零云端明文`
 
